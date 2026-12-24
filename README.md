@@ -25,4 +25,4 @@
 
 <a href="https://github.com/simplyhasrat">GitHub</a>
 
-<sub>Aquarium · fish are repos, seaweed is contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=simplyhasrat">GitSkins</a></sub>
+<sub>Aquarium · fish are repos, seaweed is contributions
